@@ -1,0 +1,258 @@
+/* ESTILOS GENERALES     */
+* {
+  margin: 0;                 /* Elimina todos los márgenes por defecto */
+  padding: 0;                /* Elimina todos los rellenos por defecto */
+  box-sizing: border-box;    /* Hace que width y height incluyan borde y padding */
+  border-radius: 5px;
+}
+
+body {
+  font-family: Arial, sans-serif; /* Fuente de todo el sitio */
+  line-height: 1.6;              /* Altura de línea (espaciado entre texto) */
+}
+
+/* HEADER */
+header {
+  border-bottom: 2px solid #ccc; /* Línea inferior gris para separar el header */
+}
+
+/* Contenedor de logo y título */
+.logo-titulo {
+  display: grid;                           /* Usa grid para organizar logo y título */
+  grid-template-columns: 150px 1fr;        /* Columna fija de 150px para logo y resto para título */
+  height: 80px;     
+  gap: 20px;                       /* Altura fija más pequeña */
+  padding: 10px;                           /* Espacio interno */
+}
+
+/* Caja del logo */
+.logo {
+  background: #ffe699;                     /* Fondo amarillo */
+  display: flex;                           /* Flexbox para centrar contenido */
+  align-items: center;                     /* Centra verticalmente */
+  justify-content: center;                 /* Centra horizontalmente */
+  font-weight: bold;                       /* Texto en negrita */
+  font-size: 0.8rem;                       /* Tamaño de letra pequeño */
+  padding: 5px;                            /* Espacio interno */
+}
+
+/* Imagen del logo */
+.logo img {
+  max-width: 100%;                         /* Que nunca se salga del contenedor */
+  max-height: 60px;                        /* Altura máxima del logo */
+}
+
+/* Caja del título */
+.titulo {
+  background: #8faadc;                     /* Fondo azul claro */
+  display: flex;                           /* Flexbox */
+  justify-content: center;                 /* Centra texto horizontalmente */
+  align-items: center;                     /* Centra texto verticalmente */
+  font-weight: bold;                       /* Texto en negrita */
+  font-size: 0.9rem;                       /* Texto más pequeño */
+  padding: 5px;                            /* Espacio interno */
+}
+
+/* NAVEGACIÓN (NAV)      */
+nav {
+  background: #fdfafa;                     /* Fondo gris muy claro */
+  padding: 8px 0;                          /* Espaciado arriba y abajo */
+}
+
+/* Lista del menú */
+nav ul {
+  display: flex;                           /* Coloca las opciones en fila */
+  justify-content: center;                 /* Centra todo el menú */
+  gap: 20px;                               /* Espacio entre opciones */
+  list-style: none;                        /* Quita las viñetas */
+}
+
+/* Links de navegación */
+nav a {
+  color: black;                            /* Texto negro */
+  text-decoration: none;                   /* Quita subrayado */
+  font-size: 0.9rem;                       /* Tamaño del texto */
+  font-weight: bold;                       /* Negrita */
+}
+
+/* Efecto hover en links */
+nav a:hover {
+  color: #6e4f3c;                          /* Cambia a marrón al pasar mouse */
+}
+/* SECCIÓN  CURSOS*/
+.contenedor {
+  display: grid;                           /* Usa grid */
+  grid-template-columns: 250px 1fr;        /* Cajita de 250px + cursos que ocupan el resto */
+  gap: 20px;                               /* Espacio entre columnas */
+  padding: 20px;                           /* Espacio interno */
+  background: #f5f5f5;                     /* Fondo gris claro */
+}
+
+/* Caja de texto naranja */
+.caja-texto {
+  background: #ffa559;                     /* Fondo naranja */
+  padding: 20px;                           /* Espaciado interno */
+  border-radius: 10px;                     /* Bordes redondeados */
+}
+
+/* Botón*/
+.btn {
+  display: inline-block;                   /* Se comporta como botón */
+  margin-top: 15px;                        /* Separación del texto */
+  padding: 10px 20px;                      /* Tamaño del botón */
+  background: #f06414;                     /* Fondo naranja oscuro */
+  color: white;                            /* Texto blanco */
+  border-radius: 5px;                      /* Bordes redondeados */
+  text-decoration: none;                   /* Quita subrayado */
+}
+
+.btn:hover {
+  background: #2a4f73;                     /* Azul al pasar el mouse */
+}
+
+/* Cuadrícula de cursos */
+.cursos {
+  display: grid;                           /* Usa grid */
+  grid-template-columns: repeat(3, 1fr);   /* 3 columnas iguales */
+  gap: 15px;                               /* Espaciado entre imágenes */
+  margin-top: 10px;                        /* Separación superior */
+  background-color: #2a4f73;               /* Fondo azul */
+  padding: 20px;                           /* Espacio interno */
+  border-radius: 5px;                      /* Bordes redondeados */
+  text-align: center;
+}
+
+/* Imágenes de cursos */
+.cursos img {
+  width: 90%;                              /* Ocupan 90% del espacio */
+   height: 250px;          /* 🔹 Altura fija (ajústala a tu gusto) */
+  object-fit: cover;      /* 🔹 Recorta la imagen si es necesario, sin deformarla */
+  display: block;                          /* Evita espacios raros debajo */                    /* Mantiene proporción */
+  border-radius: 10px;                     /* Bordes redondeados */
+  transition: transform 0.3s;              /* Animación de zoom */
+}
+
+.cursos img:hover {
+  transform: scale(1.05);                  /* Zoom al pasar mouse */
+}
+
+/* SECCIÓN PROFESORES    */
+.profesores {
+  display: grid;                           /* Usa grid */
+  grid-template-columns: 200px 1fr 1fr;    /* Columna 1 = foto | Col 2 = perfil | Col 3 = logros */
+  gap: 10px;                               /* Espacio entre cajas */
+  padding: 20px;                           /* Relleno */
+  background: #f9f9f9;                     /* Fondo gris claro */
+  align-items: start;                      /* Alinea al inicio (arriba) */
+}
+
+/* Caja de la foto */
+.profesor-foto {
+  text-align: center;                      /* Centra contenido */
+  border: 1px solid #ccc;                  /* Borde gris */
+  padding: 10px;                           /* Espaciado interno */
+  background: #fff;                        /* Fondo blanco */
+}
+
+/* Nombre del profesor */
+.profesor-foto h3 {
+  font-size: 0.9rem;                       /* Texto pequeño */
+  margin-bottom: 10px;                     /* Espaciado debajo */
+}
+
+/* Imagen del profesor */
+.profesor-foto img {
+  width: 120px;                            /* Tamaño fijo de ancho */
+  height: 120px;                           /* Tamaño fijo de alto */
+  object-fit: cover;                       /* Ajusta imagen sin deformarla */
+  border-radius: 50%;                      /* Foto circular */
+  border: 2px solid #ccc;                  /* Borde gris */
+}
+
+/* Cajas de perfil y logros */
+.profesor-info, .profesor-logros {
+  background: #e3f2fd;                     /* Fondo azul muy claro */
+  border: 1px solid #ccc;                  /* Borde gris */
+  padding: 80px;                           /* Espaciado interno */
+  border-radius: 5px;                      /* Bordes redondeados */
+  font-size: 0.9rem;                       /* Tamaño de texto */
+}
+.profesor-logros {
+  background: #e8f5e9;                     /* Verde claro */
+  border: 1px solid #ccc;                  /* Borde gris */
+  padding: 80px;                           /* Espacio interno grande */
+  border-radius: 5px;                      /* Bordes redondeados */
+  text-align: center;                      /* Texto centrado */
+  font-size: 0.95rem;                      /* Tamaño de texto */
+  font-weight: bold;                       /* Negrita */
+}
+
+/* Caja de logros diferente */
+.profesor-logros {
+  background: #fff3e0;                     /* Fondo naranja claro */
+}
+/* VIDEOS CURSOS         */
+.videos {
+  padding: 20px;                           /* Espaciado interno */
+  
+}
+
+.videos-cursos {
+  display: grid;                           /* Grid adaptable */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  /* Se crean columnas automáticas con un mínimo de 280px */
+  gap: 20px;                               /* Espaciado entre videos */
+}
+
+.videos-cursos article {
+  border: 1px solid #ccc;                  /* Borde gris */
+  border-radius: 10px;                     /* Bordes redondeados */                      /* Esconde contenido que sobresalga */
+  transition: transform 0.3s;              /* Animación suave */
+}
+
+.videos-cursos article:hover {
+  transform: translateY(-5px);             /* Efecto de “flotar” al pasar mouse */
+}
+
+.videos-cursos img {
+  width: 100%;                             /* Imagen ocupa todo el ancho */
+  display: block;                          /* Evita espacios raros debajo */
+}
+
+/* FOOTER*/
+footer {
+  background: #333;                        /* Fondo gris oscuro */
+  color: white;                            /* Texto blanco */
+  padding: 30px;                           /* Espaciado interno */
+}
+
+.footer-grid {
+  display: grid;                           /* Grid adaptable */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  /* Columnas automáticas con mínimo 220px */
+  gap: 20px;                               /* Espaciado entre cajas */
+}
+
+footer a {
+  color: #ffa559;                          /* Enlaces naranjas */
+  text-decoration: none;                   /* Sin subrayado */
+}
+
+footer a:hover {
+  text-decoration: underline;              /* Subrayado al pasar mouse */
+}
+
+/* RESPONSIVO*/
+@media (max-width: 768px) {
+  .contenedor {
+    grid-template-columns: 1fr;            /* Una sola columna en móviles */
+  }
+
+  .profesores {
+    grid-template-columns: 1fr;            /* Una sola columna en móviles */
+  }
+
+  .videos-cursos {
+    grid-template-columns: 1fr;            /* Una sola columna en móviles */
+  }
+}
